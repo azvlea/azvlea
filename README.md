@@ -1,4 +1,4 @@
-## Hi there 👋
+uh, I made this without thinking of what to put here.. so, hi..? I guess?<br><br>[Discord](https://discordapp.com/users/957239150808035370) · <!-- I should probably put something else here. !-->
 
 <!--
 **azvlea/azvlea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
